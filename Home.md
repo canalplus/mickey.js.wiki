@@ -3,8 +3,8 @@
 ## Mickey for the apps
 
 If you need to use this script in your apps, you need to know some more things.
-It is necessary to grab the keys used for the navigation.Otherwise, an error "cannot move" will be thrown.
-In the following sample, don't forget to import lodash.js, r7extlib.js, and mickey.js scripts in the <head> markups.
+It is necessary to grab the keys used for the navigation. Otherwise, an error "cannot move" will be thrown.
+In the following sample, don't forget to import lodash.js, r7extlib.js, and mickey.js scripts in the head markups.
 
 ## Example
 
